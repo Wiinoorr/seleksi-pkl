@@ -1,0 +1,21 @@
+Judul    : Program Peminjaman Buku Perpustakaan
+Nama     : Dewi Nur Ferlina Sugiati
+Bahasa   : Python
+
+Deskripsi:
+Program ini digunakan untuk mengelola peminjaman buku perpustakaan
+dan menghitung denda keterlambatan berdasarkan status member.
+
+Fitur Program:
+- Input data peminjam dan buku
+- Validasi input
+- Perhitungan keterlambatan dan denda
+- Penentuan status member
+- Menampilkan daftar buku menggunakan loop
+
+Testing:
+Program diuji dengan beberapa skenario input berbeda dan
+menghasilkan output yang sesuai.
+
+Kesimpulan:
+Program berjalan dengan baik sesuai dengan ketentuan task seleksi PKL.
